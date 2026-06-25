@@ -2,7 +2,7 @@
 %TAG !u! tag:unity3d.com,2011:
 --- !u!78 &1
 TagManager:
-  serializedVersion: 2
+  serializedVersion: 3
   tags: []
   layers:
   - Default
@@ -41,3 +41,23 @@ TagManager:
   - name: Default
     uniqueID: 0
     locked: 0
+  - name: Ground
+    uniqueID: 75996915
+    locked: 0
+  - name: WalkInFront
+    uniqueID: 556451037
+    locked: 0
+  - name: Collision
+    uniqueID: 3418922893
+    locked: 0
+  - name: Player
+    uniqueID: 3818402853
+    locked: 0
+  - name: WalkBehind
+    uniqueID: 3286278959
+    locked: 0
+  - name: De
+    uniqueID: 1525612999
+    locked: 0
+  m_RenderingLayers:
+  - Default
